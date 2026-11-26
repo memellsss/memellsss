@@ -1,35 +1,35 @@
 # Melany Ayala
 
-**Estudante de Sistemas de Informação na FIAP · Estagiária de desenvolvimento de software full-stack**
+**Information Systems student at FIAP · Full-stack software development intern**
 
-Atuo na Venturi Corretora e uso este perfil para compartilhar projetos de desenvolvimento web, robótica e análise de dados.
+I work at Venturi Corretora and share projects in web development, robotics, and data analytics here.
 
-## Projetos em destaque
+## Featured Projects
 
 ### [Heriny](https://github.com/memellsss/heriny)
 
-Site do robô Heriny, um projeto acadêmico de robótica da FIAP. A página reúne a história do robô, uma galeria e a apresentação da equipe.
+Website for Heriny, a student robotics project at FIAP. It tells the story of the robot, showcases a photo gallery, and introduces the team.
 
-**HTML · CSS · JavaScript** — [Ver site](https://heriny.vercel.app/)
+**HTML · CSS · JavaScript** — [Visit the site](https://heriny.vercel.app/)
 
 ### [Travel App](https://github.com/memellsss/travel-app)
 
-Guia de escalada em rocha no Brasil. Reúne seis destinos com busca por localização, filtros por modalidade e um mapa com links para traçar rotas.
+A rock climbing guide to six destinations in Brazil. Search by location, filter by climbing style, and use the embedded Google Maps view to find a destination and get directions.
 
-**Next.js · React · TypeScript · Google Maps** — [Explorar o guia](https://travel-app-phi-one.vercel.app/)
+**Next.js · React · TypeScript · Google Maps** — [Explore the guide](https://travel-app-phi-one.vercel.app/)
 
 ### [Beauty Commerce Analytics](https://github.com/memellsss/beauty-commerce-analytics)
 
-Análise de vendas e previsão de demanda para um e-commerce fictício de beleza. O projeto usa dados simulados e inclui um pipeline em Python e um relatório no Power BI para acompanhar indicadores de vendas e projeções por categoria.
+Sales analysis and demand forecasting for a fictional online beauty store. The project uses simulated data and includes a Python pipeline and a Power BI report for tracking sales metrics and reviewing forecasts by product category.
 
-**Python · Power BI** — [Ver a prévia da análise](https://github.com/memellsss/beauty-commerce-analytics/blob/main/docs/preview.svg)
+**Python · Power BI** — [Preview the analysis](https://github.com/memellsss/beauty-commerce-analytics/blob/main/docs/preview.svg)
 
-## Sobre mim
+## About Me
 
-- Curso Sistemas de Informação na FIAP, com previsão de conclusão em dezembro de 2028.
-- Estou aprendendo Swift e explorando o desenvolvimento para iOS.
-- Também me interesso por governança de TI, métodos ágeis e UX Writing.
+- I'm studying Information Systems at FIAP and expect to graduate in December 2028.
+- I'm learning Swift and exploring iOS development.
+- I'm also interested in IT governance, agile practices, and UX writing.
 
-## Contato
+## Contact
 
-[LinkedIn](https://www.linkedin.com/in/melany-ayala-653a02301) · [E-mail](mailto:melany.ayalaaa@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/melany-ayala-653a02301) · [Email](mailto:melany.ayalaaa@gmail.com)
