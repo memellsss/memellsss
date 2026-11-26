@@ -1,6 +1,6 @@
 # Melany Ayala
 
-**Estudante de Sistemas de Informação na FIAP · Estagiária de desenvolvimento de software**
+**Estudante de Sistemas de Informação na FIAP · Estagiária de desenvolvimento de software full-stack**
 
 Atuo na Venturi Corretora e uso este perfil para compartilhar projetos de desenvolvimento web, robótica e análise de dados.
 
