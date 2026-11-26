@@ -1,22 +1,35 @@
-# 👩🏻‍💻 Melany Ayala
+# Melany Ayala
 
-**Information Systems Student | Aspiring Full Stack Developer | Swift Learner**
+**Estudante de Sistemas de Informação na FIAP · Estagiária de desenvolvimento de software**
 
-I'm an Information Systems student (4rd term) at FIAP in São Paulo, Brazil. I am currently working at Venturi Corretora as a Software Development Intern. I'm passionate about building efficient, user-centric applications and I'm always looking for a new challenge to expand my skill set!
+Atuo na Venturi Corretora e uso este perfil para compartilhar projetos de desenvolvimento web, robótica e análise de dados.
 
-### 👩🏻‍💻 About Me
-* 🎓 Currently studying **Information Systems** at FIAP (Expected graduation: Dec 2028).
-* 💡 I have a strong interest in **IT Governance (COBIT)**, **Agile Methodologies (Scrum)**, and **UX Writing**, ensuring that the software I build is not only functional but also well-structured and easy to use.
-* 🍎 **Currently Learning:** I'm diving into the iOS ecosystem and learning **Swift**!
+## Projetos em destaque
 
-### 🚀 Featured Projects
-* ⛺ **[Travel Site](https://travel-app-phi-one.vercel.app):** A responsive camping and adventure booking platform focused on high performance. Built with **Next.js, TypeScript, and Tailwind CSS**.
-* 🤖 **[Heriny](https://heriny.vercel.app/):** The official portfolio and control logic for the "FIAP Robocop" combat robot. Includes a responsive SPA (HTML/CSS/JS) and hardware logic built with **C++ and Arduino**.
+### [Heriny](https://github.com/memellsss/heriny)
 
-### 📫 Let's Connect!
-* **LinkedIn:** [linkedin.com/in/melany-ayala-653a02301](https://www.linkedin.com/in/melany-ayala-653a02301)
-* **Email:** melany.ayalaaa@gmail.com
+Site do robô Heriny, um projeto acadêmico de robótica da FIAP. A página reúne a história do robô, uma galeria e a apresentação da equipe.
 
----
+**HTML · CSS · JavaScript** — [Ver site](https://heriny.vercel.app/)
 
+### [Travel App](https://github.com/memellsss/travel-app)
 
+Guia de escalada em rocha no Brasil. Reúne seis destinos com busca por localização, filtros por modalidade e um mapa com links para traçar rotas.
+
+**Next.js · React · TypeScript · Google Maps** — [Explorar o guia](https://travel-app-phi-one.vercel.app/)
+
+### [Beauty Commerce Analytics](https://github.com/memellsss/beauty-commerce-analytics)
+
+Análise de vendas e previsão de demanda para um e-commerce fictício de beleza. O projeto usa dados simulados e inclui um pipeline em Python e um relatório no Power BI para acompanhar indicadores de vendas e projeções por categoria.
+
+**Python · Power BI** — [Ver a prévia da análise](https://github.com/memellsss/beauty-commerce-analytics/blob/main/docs/preview.svg)
+
+## Sobre mim
+
+- Curso Sistemas de Informação na FIAP, com previsão de conclusão em dezembro de 2028.
+- Estou aprendendo Swift e explorando o desenvolvimento para iOS.
+- Também me interesso por governança de TI, métodos ágeis e UX Writing.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/melany-ayala-653a02301) · [E-mail](mailto:melany.ayalaaa@gmail.com)
