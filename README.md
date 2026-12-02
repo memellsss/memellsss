@@ -1,35 +1,45 @@
+![Full-stack development: from interface to data](assets/profile-banner.svg)
+
 # Melany Ayala
 
-**Information Systems student at FIAP · Full-stack software development intern**
+**Full-stack development intern at Venturi Corretora · Information Systems student at FIAP**
 
-I work at Venturi Corretora and share projects in web development, robotics, and data analytics here.
-
-## Featured Projects
-
-### [Heriny](https://github.com/memellsss/heriny)
-
-Website for Heriny, a student robotics project at FIAP. It tells the story of the robot, showcases a photo gallery, and introduces the team.
-
-**HTML · CSS · JavaScript** — [Visit the site](https://heriny.vercel.app/)
-
-### [Travel App](https://github.com/memellsss/travel-app)
-
-A rock climbing guide to six destinations in Brazil. Search by location, filter by climbing style, and use the embedded Google Maps view to find a destination and get directions.
-
-**Next.js · React · TypeScript · Google Maps** — [Explore the guide](https://travel-app-phi-one.vercel.app/)
-
-### [Beauty Commerce Analytics](https://github.com/memellsss/beauty-commerce-analytics)
-
-Sales analysis and demand forecasting for a fictional online beauty store. The project uses simulated data and includes a Python pipeline and a Power BI report for tracking sales metrics and reviewing forecasts by product category.
-
-**Python · Power BI** — [Preview the analysis](https://github.com/memellsss/beauty-commerce-analytics/blob/main/docs/preview.svg)
-
-## About Me
-
-- I'm studying Information Systems at FIAP and expect to graduate in December 2028.
-- I'm learning Swift and exploring iOS development.
-- I'm also interested in IT governance, agile practices, and UX writing.
-
-## Contact
+I’m interested in how the pieces of a product fit together: the interface people use, the logic behind it, and the data that supports it. My projects here range from interactive web apps to Python pipelines and dashboards.
 
 [LinkedIn](https://www.linkedin.com/in/melany-ayala-653a02301) · [Email](mailto:melany.ayalaaa@gmail.com)
+
+## Selected projects
+
+### [Travel App](https://github.com/memellsss/travel-app) · Interactive web app
+
+A rock-climbing guide to six destinations in Brazil. Search by location, filter by climbing style, and open a destination in the embedded Google Maps view.
+
+**Next.js · React · TypeScript · Tailwind CSS** · [Live demo](https://travel-app-phi-one.vercel.app/)
+
+### [Beauty Commerce Analytics](https://github.com/memellsss/beauty-commerce-analytics) · Data pipeline & dashboard
+
+A Python pipeline that generates and validates simulated sales data, forecasts demand by category, and feeds a Power BI report.
+
+**Python · Power BI · DAX** · [Dashboard preview](https://github.com/memellsss/beauty-commerce-analytics/blob/main/docs/preview.svg)
+
+### [DigiBuyBR](https://github.com/memellsss/SI-Marketplace) · Marketplace requirements
+
+A FIAP project that documents requirements for a marketplace platform.
+
+### [Heriny](https://github.com/memellsss/heriny) · Robotics project website
+
+A website that introduces the FIAP robotics team and showcases its work through a photo gallery.
+
+**HTML · CSS · JavaScript** · [Live site](https://heriny.vercel.app/)
+
+## Tech stack
+
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS
+- **Data & analytics:** Python, Power BI, DAX, Power Query
+- **Tools & deployment:** Git, GitHub, Vercel
+
+## Currently
+
+- Studying Information Systems at FIAP, with an expected graduation in December 2028.
+- Learning Swift and exploring iOS development.
+- Interested in IT governance, agile practices, and UX writing.
