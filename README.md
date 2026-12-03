@@ -10,6 +10,12 @@ I’m interested in how the pieces of a product fit together: the interface peop
 
 ## Selected projects
 
+### [Personal Portfolio](https://melany-ayala-portfolio.vercel.app/) · Interactive project gallery
+
+A responsive portfolio with a filterable gallery of my web and data projects, a technical skills section, and a custom cherry blossom illustration.
+
+**TypeScript · HTML · CSS · Vite**
+
 ### [Travel App](https://github.com/memellsss/travel-app) · Interactive web app
 
 A rock-climbing guide to six destinations in Brazil. Search by location, filter by climbing style, and open a destination in the embedded Google Maps view.
