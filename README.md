@@ -22,9 +22,6 @@ A Python pipeline that generates and validates simulated sales data, forecasts d
 
 **Python · Power BI · DAX** · [Dashboard preview](https://github.com/memellsss/beauty-commerce-analytics/blob/main/docs/preview.svg)
 
-### [DigiBuyBR](https://github.com/memellsss/SI-Marketplace) · Marketplace requirements
-
-A FIAP project that documents requirements for a marketplace platform.
 
 ### [Heriny](https://github.com/memellsss/heriny) · Robotics project website
 
