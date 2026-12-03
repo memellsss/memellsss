@@ -32,7 +32,10 @@ A website that introduces the FIAP robotics team and showcases its work through 
 ## Tech stack
 
 - **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS
-- **Data & analytics:** Python, Power BI, DAX, Power Query
+- **Backend:** Java, Go
+- **Databases & querying:** PostgreSQL, SQLite, SQL
+- **Other programming languages:** C, Python
+- **Data & analytics:** Power BI, DAX, Power Query
 - **Tools & deployment:** Git, GitHub, Vercel
 
 ## Currently
