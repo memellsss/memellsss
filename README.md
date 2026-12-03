@@ -6,7 +6,7 @@
 
 I’m interested in how the pieces of a product fit together: the interface people use, the logic behind it, and the data that supports it. My projects here range from interactive web apps to Python pipelines and dashboards.
 
-[LinkedIn](https://www.linkedin.com/in/melany-ayala-653a02301) · [Email](mailto:melany.ayalaaa@gmail.com)
+[Portfolio](https://melany-ayala-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/melany-ayala-653a02301) · [Email](mailto:melany.ayalaaa@gmail.com)
 
 ## Selected projects
 
