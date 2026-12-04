@@ -35,17 +35,16 @@ A website that introduces the FIAP robotics team and showcases its work through 
 
 **HTML · CSS · JavaScript** · [Live site](https://heriny.vercel.app/)
 
-## Tech stack
+## Tech stack & skills
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS
-- **Backend:** Java, Go
-- **Databases & querying:** PostgreSQL, SQLite, SQL
-- **Other programming languages:** C, Python
-- **Data & analytics:** Power BI, DAX, Power Query
-- **Tools & deployment:** Git, GitHub, Vercel
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind CSS
+- **Backend & databases:** Java, Go, SQL, PostgreSQL, SQLite
+- **Programming & data analytics:** C, Python, Power BI, DAX, Power Query
+- **Tools:** Git, GitHub, Vercel, OpenCode
+- **Skills:** AI agent orchestration, IT governance
 
 ## Currently
 
 - Studying Information Systems at FIAP, with an expected graduation in December 2028.
 - Learning Swift and exploring iOS development.
-- Interested in IT governance, agile practices, and UX writing.
+- Interested in agile practices and UX writing.
